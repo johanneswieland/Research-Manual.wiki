@@ -1,1 +1,3 @@
-Welcome to the RA-Manual wiki!
+This living document contains our RA manual.
+
+You can navigate the manual using the table of contents bar on the right of the page.
