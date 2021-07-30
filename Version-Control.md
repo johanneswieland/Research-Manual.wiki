@@ -12,7 +12,7 @@ The basics of version control are:
 
 Why not Dropbox? Michael Stepner: [Git vs Dropbox](https://michaelstepner.com/blog/git-vs-dropbox/)
 
-# Starting Git
+# Starting with Git
 
 We use Git for version control.
 
@@ -29,6 +29,11 @@ To get started with working on an *existing* repository:
     * The `LOCAL\_FOLDER\_DIRECTORY` is the directory of the folder you created in step 2.
 1. To be able to push to the repo you have to add it as a remote.
 
+# Setting up Git
+
+Before using Git you should start a basic configuration:
+
+1. 
 
 # Using Git
 
@@ -75,3 +80,38 @@ git commit -m "<commit message>"
 # You can sequentially commit individual file. 
 # Bitbucket bundles these commits and displays the individual commit messages for each part.
 ```
+
+# A Typical Workflow in Git
+
+
+
+
+# Merge Conflicts
+
+Merge conflicts are not uncommon but often can be resolved without much trouble. You can follow these steps:
+1. `git checkout <the branch you have been working on>'
+1. `git pull origin <master branch on your machine>' (on my machine this is called ``master'').
+1. You should see a message that the merge failed because of file conflicts.
+1. Navigate to the conflicted files in your code editor (VSC, Atom). 
+In the sections with conflicts you should see options to accept either the incoming change or the outgoing change (or both). 
+Select the appropriate one.
+1. Add and commit the resolved files.
+1. `git push origin <the branch you have been working on>'
+\end{enumerate}
+
+# *Large* Files
+
+Git is very good at handling code files because these are generally small and 
+some version of pure text. 
+
+Git is not very good at handling data files. Usually data is hashed, which means
+that everytime you change one value in a datafile the entire data structure 
+changes. So git will store an entire new version of the datafile since everything
+changed. Even with data files as small as a few MB, we will quickly exhaust storage
+space in git. The same applies to pdf files. For this reason, you should only 
+add files to git if they are readable in a text editor. To implement this 
+policy the input and output folders of each task directory need to be included in the 
+gitignore file.
+
+Note that anyone should be able to recreate the datafiles by running make (see below), so 
+do not loose anything from not storing the input and output folders.
