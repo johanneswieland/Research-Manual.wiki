@@ -138,7 +138,7 @@ Select the appropriate one.
 1. Add and commit the resolved files.
 1. `git push origin <the branch you have been working on>`
 
-# `.gitgnore`
+# .gitgnore
 
 You can instruct git not to track certain files using the `.gitignore` file. 
 
