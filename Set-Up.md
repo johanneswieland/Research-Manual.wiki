@@ -26,6 +26,10 @@ For instructions on how to get a repository on your computer and a typical workf
 Github
 -----------
 
+We use Github for two purposes:
+1. As our main repository for our project.
+1. As task manager.
+
 Text Editor
 -----------
 
@@ -35,7 +39,7 @@ editor for use across all code files.
 
 Many choices are available and you should experiment and see what works
 best for you. Emacs and Vim are classics. I currently use Visual Studio
-Code, which has an integrated terminal as well as excellent extensions
+Code, which has an integrated terminal and Git as well as excellent extensions
 for Python, Stata, and Latex. I have also heard good things about
 Sublime, though I have not used it myself.
 
