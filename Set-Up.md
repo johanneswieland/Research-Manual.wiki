@@ -1,7 +1,32 @@
-Software
+Set-Up
 ========
 
-You should have the following software installed on your computer:
+The following are the main tools we use in our workflow. 
+
+Git
+-----------
+
+We use Git for [version control](https://github.com/johanneswieland/RA-Manual/wiki/Version-Control). You will need to install a Git command line tools and, optionally, a GUI. See the [Git homepage](https://git-scm.com/downloads) for installation instructions.
+
+### Configure Your Profile
+
+After installing, you will need to configure your profile.
+
+1. Set your name and email. This will be part of your commit messages so we know where they are coming from.
+    1. `git config --global user.name "John Doe"`
+    1. `git config --global user.email johndoe@example.com`
+
+1. Set up your editor for commit messages. 
+    1. Run `git config --global core.editor <editor>`, where `<editor>` can be emacs, vi, code etc. 
+        * The editor must be part of your `PATH` variable. 
+It is if `<editor> -help` executes without error. For Visual Studio Code you can follow 
+[these steps](https://code.visualstudio.com/docs/editor/versioncontrol#_vs-code-as-git-editor) 
+to add VSC to your path.
+
+For instructions on how to get a repository on your computer and a typical workflow in git, see the section on [version control](https://github.com/johanneswieland/RA-Manual/wiki/Version-Control).
+
+Github
+-----------
 
 Text Editor
 -----------
