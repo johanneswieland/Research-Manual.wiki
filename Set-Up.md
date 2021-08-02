@@ -30,6 +30,8 @@ We use Github for two purposes:
 1. As our main repository for our project.
 1. As task manager.
 
+To access and contribute to any of our repositories you will need to create a Github account.
+
 Text Editor
 -----------
 
