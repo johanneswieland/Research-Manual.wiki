@@ -32,6 +32,11 @@ We use Github for two purposes:
 
 To access and contribute to any of our repositories you will need to create a Github account.
 
+We use Github Issues to track tasks. It will be the main tool by which we communicate what has been accomplished and 
+what needs to be done. The main advantage of this system is that  all our communication about the project is preserved and be searched and accessed in the future if needed.
+
+Github Issues naturally fits with the task-based approach we take in our projects.
+
 Text Editor
 -----------
 
