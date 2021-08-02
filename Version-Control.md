@@ -18,25 +18,6 @@ It will take a while to get used to Git and understand how to use it. The good n
 
 We use Git for version control.
 
-## Configure Your Profile
-
-1. Set your name and email. This will be part of your commit messages so we know where they are coming from.
-    1. `git config --global user.name "John Doe"`
-    1. `git config --global user.email johndoe@example.com`
-
-1. Set up your editor for commit messages. 
-    1. Run `git config --global core.editor <editor>`, where `<editor>` can be emacs, vi, code etc. 
-        * The editor must be part of your `PATH` variable. 
-It is if `<editor> -help` executes without error. For Visual Studio Code you can follow 
-[these steps](https://code.visualstudio.com/docs/editor/versioncontrol#_vs-code-as-git-editor) 
-to add VSC to your path.
-    
-1. Add a default commit message. 
-
-    * I like [Chris Beams' Template](https://chris.beams.io/posts/git-commit/) and I usually include it in the root of the repository as `.gitmessage.txt`. 
-You can add it using `git config --global commit.template .gitmessage.txt`.
-
-
 ## Getting an *Existing* Git Repository onto Your Computer
 
 To get started with working on an *existing* repository: 
@@ -58,8 +39,6 @@ In our example `<folder path>` is `~/Dropbox/CoolProject/Tasks`.
     * The `<LOCAL FOLDER DIRECTORY>` is the directory of the folder you created in step 2.
 
 1. To be able to push to the repo you have to add it as a remote.
-
-
 
 # A Typical Workflow in Git
 
@@ -102,7 +81,7 @@ For more details on git commands see the [reference manual](https://git-scm.com/
     * You have to execute this command for each file you want to add.
 
 1. `git commit`
-    * If you followed the directions in [setting up your profile](#configure-your-profile), 
+    * If you follow the directions in [Commit Message](#commit-messages), 
 then the editor will open and you can write the commit message.
     * The commit message should describe the key objectives and changes that were made.
     * After you finish writing the commit message, close the file in the editor to complete your commit.
@@ -125,6 +104,12 @@ then the editor will open and you can write the commit message.
         * This is a "safe" operation in that Git prevents you from deleting the branch if it has unmerged changes.
 
 You are now back at Step 1.
+
+## Commit Message
+
+To make sure we have consistent commit messages, it is useful to start from a template. I usually include it in the root of the repository as `.gitmessage.txt`. This message is [Chris Beams' Template](https://chris.beams.io/posts/git-commit/).
+
+    * You can make it your default template by executing `git config --local commit.template .gitmessage.txt`.
 
 ## Merge Conflicts
 
