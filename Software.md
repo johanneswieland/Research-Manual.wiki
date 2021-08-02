@@ -86,7 +86,7 @@ directories of known executables.
 2.  If you use `bash` type `nano $HOME/.bashrc` if `zsh` type
     `nano $HOME/.zshrc`.
 
-3.  [step:statapath] In the file copy the line\
+3.  In the file copy the line\
     `export PATH=$PATH:/Applications/Stata/StataSE.app/Contents/MacOS`.
 
 4.  Save the file and exit.
@@ -98,7 +98,7 @@ Alternatively (MacOS only) you can:
 
 1.  In any directory create a file called “stata” using `nano stata`.
 
-2.  [step:statapath2] Copy the directory path
+2.  Copy the directory path
     `/Applications/Stata/StataSE.app/Contents/MacOS` into the file.
 
 3.  Save and exit.
@@ -108,5 +108,4 @@ Alternatively (MacOS only) you can:
 5.  Copy the “stata” file into that the `/etc/paths.d`. You will have to
     enter your password.
 
-If you use StataMP or plain Stata, you need to replace StataSE in steps
-[step:statapath] or [step:statapath2] accordingly.
+If you use StataMP or plain Stata, you will need to substitute that for StataSE in the Path variable.
