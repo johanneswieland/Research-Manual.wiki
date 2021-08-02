@@ -14,11 +14,11 @@ Why not Dropbox? Michael Stepner: [Git vs Dropbox](https://michaelstepner.com/bl
 
 It will take a while to get used to Git and understand how to use it. The good news is that Git is **very hard to screw up**. Git will prevent you from deleting work that has not been saved or undoing work by others.
 
-## Setting up Git
+# Setting up Git
 
 We use Git for version control.
 
-### Configure Your Profile
+## Configure Your Profile
 
 1. Set your name and email. This will be part of your commit messages so we know where they are coming from.
     1. `git config --global user.name "John Doe"`
@@ -67,10 +67,15 @@ As you learn Git, it may be useful to reference the following workflow.
 
 I am assuming that you start on a new repo, with "master" (or "main") as the only branch.
 
-[For more details on git commands see below](#common-git-commands)
+For more details on git commands see the [reference manual](https://git-scm.com/docs) and the [Pro Git book](https://git-scm.com/book/en/v2)
 
 1. `git status`
-    * This should always be your first command. You want to check:
+    * This should always be your goto command. The status will tell you:
+        - On which branch you are on.
+        - Whether your branch is up to date.
+    * Files that have changes and files that are staged for commit.
+    * Files that are not tracked.
+    * You want to check:
         1. Are there leftover branches other than master?
         1. Do I have any changes that I have not committed yet?
     * If you followed this check list the answer should be no to both questions.
@@ -80,9 +85,9 @@ I am assuming that you start on a new repo, with "master" (or "main") as the onl
     * ALWAYS NEEDS TO BE RUN BEFORE CREATING A NEW BRANCH
 
 1. `git checkout -b <branch_name>`
-    * Creates a new branch named `<branch_name>`
+    * Creates a new branch named `<branch_name>`.
     * You should never work on master.
-    * If you need to create a new branch use `git checkout -b <branch_name>'
+    * Equivalent to `git branch <branch_name>' followed by `git checkout <branch_name>'.
 
 1. `git status`
     * Verify that you are on the new branch.
@@ -94,9 +99,14 @@ I am assuming that you start on a new repo, with "master" (or "main") as the onl
 1. `git add <file_name>`
     * You can see what filenames can be added by running `git status'
     * If you are happy with your code, stage it using git add.
+    * You have to execute this command for each file you want to add.
 
 1. `git commit`
-    * After you type this command you can write your commit message.
+    * If you followed the directions in [setting up your profile](#configure-your-profile), 
+then the editor will open and you can write the commit message.
+    * The commit message should describe the key objectives and changes that were made.
+    * After you finish writing the commit message, close the file in the editor to complete your commit.
+    * You can cancel a commit by deleting all the contents of the commit message and closing the file.
 
 1. `git push`
     * Sends your changes to remote depository.
@@ -112,10 +122,11 @@ I am assuming that you start on a new repo, with "master" (or "main") as the onl
         * This syncs your master branch with the repository, including the changes you made on `<branch_name>'
     1. `git branch -d <branch_name>`
         * This deletes your branch. The master branch should be the only one left.
+        * This is a "safe" operation in that Git prevents you from deleting the branch if it has unmerged changes.
 
 You are now back at Step 1.
 
-### Merge Conflicts
+## Merge Conflicts
 
 Merge conflicts are not uncommon but often can be resolved without much trouble. You can follow these steps:
 1. `git checkout <the branch you have been working on>`
@@ -127,7 +138,15 @@ Select the appropriate one.
 1. Add and commit the resolved files.
 1. `git push origin <the branch you have been working on>`
 
-# *Large* Files
+# `.gitgnore`
+
+You can instruct git not to track certain files using the `.gitignore` file. 
+
+If you download an existing repository it will usually include a `.gitignore` file. For your own repositories you can create it using `touch .gitignore` in the command line.
+
+You can edit the `.gitignore` file just like a text file. For instance, in my repos the first two lines are usually `*/input` and `*/output`. This instructs git to ignore all files in folders called "input" and "output". See [large files](#large-files) to see why I want those folders ignored. You can also ignore all files of a certain class by adding `*.[filetype]` to the `.gitignore` file. For example, *.pdf, will ignore all PDF documents.
+
+## Large Files
 
 Git is very good at handling code files because these are generally small and 
 some version of pure text. 
@@ -143,51 +162,3 @@ gitignore file.
 
 Note that anyone should be able to recreate the datafiles by running make (see below), so 
 do not loose anything from not storing the input and output folders.
-
-# Common Git Commands
-
-For the most part we only need a few commands in our daily use of git:
-
-1. `git status`
-     Gives you an overview of the status of your repository:
-    * Whether your repository is up to date.
-    * Files that have changes and files that are staged for commit.
-    * Files that are not tracked.
-
-
-1. `git pull`
-    * Updates your local code base with the contents of the remote repository.
-    * Your code base should be up to date after running this command.
-
-1. `git branch`
-    * List all of the branches in your repository.
-
-1. `git branch <branch>`
-    * Create a new branch called <branch>. This does not check out the new branch.
-
-1. `git branch -d <branch>`
-    * Delete the specified branch. This is a "safe" operation in that Git prevents
-you from deleting the branch if it has unmerged changes.
-
-1. `git checkout <existing-branch>`
-    * Check out the specified branch, which should have already been created with
-git branch. This makes <existing-branch> the current branch, and updates the 
-working directory to match.
-
-1. `git checkout -b <new-branch>`
-    * Create and check out <new-branch>. The -b option is a convenience flag that 
-tells Git to run git branch <new-branch> before running git checkout
-<new-branch>. git checkout -b <new-branch> <existing-branch>
-
-1. `git add <filename>`
-    * Stages files that have been modified for a commit to the remote depository.
-    * You have to repeat this command for every file you want to add.
-
-1. `git commit`
-    * Commits the files that have been staged (added) to the remote depository.
-    * If you followed the directions in [setting up your profile](#configure-your-profile), 
-then the editor will open and you can edit the commit message.
-    * The commit message should describe the key objectives and changes that were made.
-    * You can cancel a commit by deleting all the contents of the commit message and closing the file.
-    * You can sequentially commit individual files, though that complicates writing the commit message. 
-    * Git bundles these commits and displays the individual commit messages for each part.
