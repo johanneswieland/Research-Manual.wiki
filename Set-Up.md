@@ -1,7 +1,7 @@
 Set-Up
 ========
 
-The following are the main tools we use in our workflow. 
+The following lists the main tools we use in our workflow and the basic set-up steps.
 
 Git
 -----------
