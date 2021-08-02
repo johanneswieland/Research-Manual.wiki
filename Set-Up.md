@@ -8,8 +8,6 @@ Git
 
 We use Git for [version control](https://github.com/johanneswieland/RA-Manual/wiki/Version-Control). You will need to install a Git command line tools and, optionally, a GUI. See the [Git homepage](https://git-scm.com/downloads) for installation instructions.
 
-### Configure Your Profile
-
 After installing, you will need to configure your profile.
 
 1. Set your name and email. This will be part of your commit messages so we know where they are coming from.
