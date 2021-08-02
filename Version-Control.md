@@ -144,7 +144,7 @@ You can instruct git not to track certain files using the `.gitignore` file.
 
 If you download an existing repository it will usually include a `.gitignore` file. For your own repositories you can create it using `touch .gitignore` in the command line.
 
-You can edit the `.gitignore` file just like a text file. For instance, in my repos the first two lines are usually `*/input` and `*/output`. This instructs git to ignore all files in folders called "input" and "output". See [large files](#large-files) to see why I want those folders ignored. You can also ignore all files of a certain class by adding `*.[filetype]` to the `.gitignore` file. For example, *.pdf, will ignore all PDF documents.
+You can edit the `.gitignore` file just like a text file. For instance, in my repos the first two lines are usually `*/input` and `*/output`. This instructs git to ignore all files in folders called "input" and "output". See [large files](#large-files) to see why I want those folders ignored. You can also ignore all files of a certain class by adding `*.[filetype]` to the `.gitignore` file. For example, `*.pdf` will ignore all PDF documents.
 
 ## Large Files
 
@@ -162,3 +162,5 @@ gitignore file.
 
 Note that anyone should be able to recreate the datafiles by running make (see below), so 
 do not loose anything from not storing the input and output folders.
+
+Small data files (a few KB) that are stored in text files (e.g., tab-delimited, csv) are fine to store in git.
