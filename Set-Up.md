@@ -3,6 +3,8 @@ Set-Up
 
 The following lists the main tools we use in our workflow and the basic set-up steps.
 
+If you use a Windows computer, you will need to [install the Windows Subsystem for Linux (WSL)](https://github.com/johanneswieland/RA-Manual/wiki/Windows).
+
 Git
 -----------
 
