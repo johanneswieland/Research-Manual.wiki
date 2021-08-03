@@ -3,4 +3,4 @@ We use [Github Issues](https://guides.github.com/features/issues/) as our task m
 Scope
 -----
 
-An issue should be a well-defined task.
+An issue should be a well-defined [task](https://github.com/johanneswieland/RA-Manual/wiki/Tasks).
