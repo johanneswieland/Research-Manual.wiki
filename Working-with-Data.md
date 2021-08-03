@@ -1,6 +1,3 @@
-Organizing Data
----------------
-
 There are two key principles for organizing and working with data:
 
 -   Store cleaned data in tables with unique, non-missing keys.
