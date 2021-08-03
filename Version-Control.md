@@ -144,7 +144,7 @@ add files to git if they are readable in a text editor. To implement this
 policy the input and output folders of each task directory need to be included in the 
 gitignore file.
 
-Note that anyone should be able to recreate the datafiles by running make (see below), so 
+Note that anyone should be able to recreate the datafiles by running [make](https://github.com/johanneswieland/RA-Manual/wiki/Make), so 
 do not loose anything from not storing the input and output folders.
 
 Small data files (a few KB) that are stored in text files (e.g., tab-delimited, csv) are fine to store in git.
