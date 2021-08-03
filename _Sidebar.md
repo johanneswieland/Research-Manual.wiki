@@ -12,4 +12,5 @@
 
 ### Appendix
 
+* [Tasks](https://github.com/johanneswieland/RA-Manual/wiki/Tasks)
 * [Windows Set-Up](https://github.com/johanneswieland/RA-Manual/wiki/Windows)
