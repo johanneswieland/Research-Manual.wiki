@@ -108,8 +108,7 @@ You are now back at Step 1.
 ## Commit Message
 
 To make sure we have consistent commit messages, it is useful to start from a template. I usually include it in the root of the repository as `.gitmessage.txt`. This message is [Chris Beams' Template](https://chris.beams.io/posts/git-commit/).
-
-    * You can make it your default template by executing `git config --local commit.template .gitmessage.txt`.
+- You can make it your default template by executing `git config --local commit.template .gitmessage.txt`.
 
 ## Merge Conflicts
 
