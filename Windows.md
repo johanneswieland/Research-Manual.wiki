@@ -2,6 +2,9 @@ If you use a Windows computer, you will need to follow some additional steps to 
 
 Windows Subsystem for Linux
 ---------------------------
+
+The Windows Subsystem for Linux allows you to run a full Linux distribution on your Windows computer and thereby access the UNIX command tools we use in our projects.
+
 1. Install [Windows Subsystem for Linux (WSL)](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
 1. Install Ubuntu (instructions in previous link)
 1. Install [Git on Ubuntu](https://docs.microsoft.com/en-us/windows/wsl/tutorials/wsl-git)
