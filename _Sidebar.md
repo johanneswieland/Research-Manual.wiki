@@ -4,6 +4,7 @@
 * [Issues](https://github.com/johanneswieland/RA-Manual/wiki/Issues)
 * [Tasks](https://github.com/johanneswieland/RA-Manual/wiki/Tasks)
 * [Version Control](https://github.com/johanneswieland/RA-Manual/wiki/Version-Control)
+* [Documenting Data](https://github.com/johanneswieland/RA-Manual/wiki/Documenting-Data)
 * [Working with Data](https://github.com/johanneswieland/RA-Manual/wiki/Working-with-Data)
 * [Make](https://github.com/johanneswieland/RA-Manual/wiki/Make)
 * [Shell](https://github.com/johanneswieland/RA-Manual/wiki/Shell)
