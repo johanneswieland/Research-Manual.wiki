@@ -4,7 +4,7 @@ As a simple guide, whenever you need to manipulate text-like files (merge, extra
 
 Shell Basics
 ============
-The best way to learn basic Shell commands is [the Software Carpentry lesson on the Unix Shell](https://software-carpentry.org/lessons/).
+The best way to learn the Shell is [the Software Carpentry lesson on the Unix Shell](https://software-carpentry.org/lessons/).
 
 A standard shell commands take the form
 `<command> <options> <argument>`
