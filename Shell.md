@@ -2,6 +2,31 @@ Shell commands can be powerful and simple ways of solving specific problems. I h
 
 As a simple guide, whenever you need to manipulate text-like files (merge, extract, ...) the Shell is likely the most efficient tool.
 
-Learning the Shell
-=================
+Shell Basics
+============
 The best way to learn basic Shell commands is [the Software Carpentry lesson on the Unix Shell](https://software-carpentry.org/lessons/).
+
+A standard shell commands take the form
+`<command> <options> <argument>`
+- Options will affect how the command operates on the argument. They generally start with one dash `-` or two dashes `--`. The see what options are available for a command, type `man <command>` to access the manual.
+- Not all functions require you to specify an argument. When no argument is supplied a default argument is used. For example, the default directory is the current directory.
+- Shell commands can be chained together with [pipes](#piping)
+
+Standard Shell Commands
+======================
+
+For reference, standard shell commands are listed below.
+
+Navigating Files and Directories
+-------------------------------
+- `pwd` lists the present working directory.
+- `ls <directory>` lists the files in the directory. Omit the argument for the present working directory.
+- `cd <directory>` allows you to navigate to a different directory.
+
+Creating Files and Directories
+-------------------------------
+- `mkdir <directory>` creates a new directory `<directory>` in the present working directory.
+- `touch <filename>` creates an empty file called `<filename>`. Make sure to supply an extension with the filename.
+
+Piping
+------
