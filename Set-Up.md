@@ -65,14 +65,14 @@ You should install:
 
 1.  Anaconda Python distribution.
 
-2.  With `conda install PACKAGE` the following pacakges:
+2.  With `conda install <package>` the following package:
     `wget, pyarrow`.
 
-3.  Using `conda install -c anaconda PACKGE` install `pandas-datareader`
+3.  Using `conda install -c anaconda <package>` install `pandas-datareader`
 
-4.  Using `conda install -c conda-forge PACKAGE` install `linearmodels`.
+4.  Using `conda install -c conda-forge <package>` install `linearmodels`.
 
-5.  General advice is to use `conda install` whenever possible and
+5.  The general advice is to use `conda install` whenever possible and
     minimize the use of `pip install`. Mixing the two can create
     complicated dependencies and make it difficult to maintain and
     update your Anaconda distribution.
