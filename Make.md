@@ -1,29 +1,32 @@
+How often have you updated your code only to find out days (or weeks) later that you did not update a subset of your results because you forgot to re-run that particular script? It is not just you. Manual execution order is naturally error-prone, which is why software has been built this way for decades. In our work, we use build automation tool called Make to prevent manual execution error.
+
 Make
 ====
 
-Make is a build automation tool that also documents our workflow. A
-basic make file declares a set of inputs, a set of outputs, and the
-recipes by which output get produced from inputs. A recipe for an output
+To use Make we have to write a makefile for each of our [tasks](https://github.com/johanneswieland/RA-Manual/wiki/Tasks). A makefile declares a set of inputs, a set of outputs, and the
+recipe(s) by which output get produced from inputs. A recipe for an output
 declares all its inputs (e.g., data files) and the code files that
 generate the output from the inputs. Just like real recipe it tells us
-what we need to produce the output we want.
+what inputs we need to produce an output.
 
-In this way Make documents the dependencies between the files in our
-project folder. If you want to know how outputs are made from inputs,
+A makefiles thereby documents the dependencies between the data and code files in our
+project folder. If you want to know how outputs are made from inputs and code scripts,
 you just need to look at the make file. Makefiles are machine-readable
 documentation that make your workflow reproducible.
 
-To execute a makefile run go to the directory and type `make` in the
-command line. That’s it. Make will execute all the recipes and produce
+To execute a makefile run go to its directory and type `make` in the
+command line. Make will execute all the recipes and produce
 outputs from inputs.
 
-If you execute `make` again (try it), it won’t do anything. Why? Because
-make sees that the outputs are more recent than their dependencies
-(inputs). From this fact it infers that no dependency has changed since
+If you execute `make` again (try it), it will not do anything. Why? Because
+make sees that the outputs have been more recently created than the inputs. 
+From this fact it infers that no dependency has changed since
 the last execution of `make`. And since no dependency has changed, the
-output would also not change. So it is a waste of our time to run
-everything again. Make only reruns a recipe if its dependencies have
+output would also not change. So Make rightly concludes that it is a waste of time to run
+everything again. Make only executes a recipe if its dependencies have
 changed more recently than its outputs.
+
+If we do change to either a script and an input file then Make will recreate the output file. Further, since the output is an input to another downstream task, Make will also know that it needs to rerun the downstream task since its dependencies have now changed as well. Thus, by using Make we can make sure that whatever changes we do in our project propagate to all affected downstream tasks. Thereby we avoid the error-prone manual execution of scripts.
 
 By using Make throughout our project we make sure that whenever we make
 a code change, then the downstream tasks (and only the downstream tasks)
