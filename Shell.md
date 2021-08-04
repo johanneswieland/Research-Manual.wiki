@@ -17,8 +17,7 @@ Standard Shell Commands
 
 For reference, standard shell commands are listed below.
 
-Navigating Files and Directories
--------------------------------
+### Navigating Files and Directories
 - `pwd` lists the present working directory.
 - `ls <directory>` lists the files in the directory. Omit the argument for the present working directory.
 - `cd <directory>` allows you to navigate to a different directory.
