@@ -45,16 +45,18 @@ its basic functionality. The following resources are helpful:
 
 -   Karl Broman: [minimal make](http://kbroman.org/minimal_make/)
 
--   Kieran Healy: [Pull It
-    Together](http://plain-text.co/pull-it-together.html) (The Plain
-    Person’s Guide to Plain Text Social Science)
-
 -   Zachary M. Jones: [GNU Make for Reproducible Data
     Analysis](http://zmjones.com/make/)
 
 -   The [first fifteen minutes of Lecture
     8](https://www.youtube.com/watch?v=_Ms1Z4xfqv4) in MIT’s “Missing
     Semester” CS class are a nice introduction to Make.
+
+-   Kieran Healy: [Pull It
+    Together](http://plain-text.co/pull-it-together.html) (The Plain
+    Person’s Guide to Plain Text Social Science)
+
+
 
 Writing Makefiles
 -----------------
