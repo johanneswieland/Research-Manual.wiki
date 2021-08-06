@@ -8,6 +8,7 @@
 * [Working with Data](https://github.com/johanneswieland/RA-Manual/wiki/Working-with-Data)
 * [Make](https://github.com/johanneswieland/RA-Manual/wiki/Make)
 * [Shell](https://github.com/johanneswieland/RA-Manual/wiki/Shell)
+* [Plots](https://github.com/johanneswieland/RA-Manual/wiki/Plots)
 
 
 ***
