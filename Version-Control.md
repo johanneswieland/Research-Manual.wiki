@@ -84,8 +84,8 @@ For more details on git commands see the [reference manual](https://git-scm.com/
     * If you follow the directions in [Commit Message](#commit-messages), 
 then the editor will open and you can write the commit message.
     * The commit message should describe the key objectives and changes that were made.
-    * After you finish writing the commit message, close the file in the editor to complete your commit.
-    * You can cancel a commit by deleting all the contents of the commit message and closing the file.
+    * After you finish writing the commit message, **save the message**, then close the file in the editor to complete your commit.
+    * If you do not save your commit will be cancelled. Similarly, you can cancel a commit by deleting all the contents of the commit message and closing the file.
 
 1. `git push`
     * Sends your changes to remote depository.
