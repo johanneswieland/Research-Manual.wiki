@@ -29,3 +29,10 @@ For reference, standard shell commands are listed below.
 
 Piping and Filtering
 --------------------
+
+
+Shell Scripts
+=============
+* `.sh` extension
+* first line is `#!/bin/sh` to identify the shell
+* to make executable type `chmod +x filename.sh`
