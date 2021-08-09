@@ -20,6 +20,8 @@ Of course, at this stage the makefile does not know how to create this output. T
 ```
 This part of the code is called a "recipe". Just like a cookbook, it tells us what steps we need to follow to create a desired output from a set of inputs. **Note**: the commands must be indented or separated by four spaces from the left edge.
 
+You can write multiple recipes in a makefile. One recipe's output may be an input to another recipe. Make will see these dependencies and automatically execute the recipes in the correct order.
+
 A makefiles thereby documents the dependencies between the data and code files in our
 project folder. If you want to know how outputs are made from inputs and code scripts,
 you just need to look at the make file. Makefiles are machine-readable
