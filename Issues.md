@@ -4,3 +4,20 @@ Scope
 -----
 
 An issue should be a well-defined [task](https://github.com/johanneswieland/RA-Manual/wiki/Tasks).
+
+
+
+If you are assigned multiple task complete one before you start the next.
+
+Working on an Issue
+-------------------
+- [Create a branch](https://github.com/johanneswieland/Research-Manual/wiki/Version-Control) called issue-<issue number>.
+- You are the best judge of when your task is completed.
+
+Deliverable
+-----------
+- Each completed issue should have a clearly defined deliverable. These usually include:
+     - A completed task directory with a markdown file describing what the code does.
+     - An entry in the logbook of the results of the exercise.
+
+- Each completed issue should close with a summary. The summary describes the reason for proceeding in the way you did and a link to the deliverable(s).
