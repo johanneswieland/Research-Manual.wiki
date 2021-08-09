@@ -78,10 +78,10 @@ its basic functionality. The following resources are helpful:
 
 
 
-Writing Makefiles
------------------
+Writing More Complex Makefiles
+------------------------------
 
-Below is an example of a simple makefile. Most make files we want to
+Below is an example of a more complex makefile. Most make files we want to
 write have a similar structure.
 
 ``` {.makefile language="make"}
