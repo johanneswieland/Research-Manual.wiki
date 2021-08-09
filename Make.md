@@ -27,16 +27,16 @@ project folder. If you want to know how outputs are made from inputs and code sc
 you just need to look at the make file. Makefiles are machine-readable
 documentation that make your workflow reproducible.
 
-To make it a bit more concrete, suppose you have some dataset `downloadeddata.csv` and a script that cleans the data `cleandata.py` and stores the output as `cleandata.csv`. The `cleandata.csv` dataset is then used as an input in `analysis.py`, which produces `coolplot.eps`.
+To make it a bit more concrete, suppose you have some dataset `downloadeddata.csv` and a script that cleans the data `cleandata.py` and stores the output as `cleandata.csv`. The `cleandata.csv` dataset is then used as an input in `analysis.py`, which produces `coolplot.eps` and `evenbetterplot.eps`.
 
 Your makefile would look like this:
 ``` {.makefile language="make"}
-all: cleandata.csv coolplot.eps
+all: cleandata.csv coolplot.eps evenbetterplot.eps
 
 cleandata.csv: cleandata.py downloadeddata.csv
     python cleandata.py
 
-coolplot.eps: analysis.py cleandata.csv
+coolplot.eps evenbetterplot.eps: analysis.py cleandata.csv
     python analysis.py
 ```
 With this makefile we have encoded the workflow. We do not need to write a separate metadata heading at the top of `cleandata.py` to explain what it does. The makefile already tells us what is going on: `cleandata.py` creates `cleandata.csv` from `downloadeddata.csv`.
