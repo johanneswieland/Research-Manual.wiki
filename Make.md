@@ -7,16 +7,32 @@ What a mess! Which is why software has not been built this way for decades. In o
 Make
 ====
 
-To use Make we have to write a makefile for each of our [tasks](https://github.com/johanneswieland/RA-Manual/wiki/Tasks). A makefile declares a set of inputs, a set of outputs, and the
-recipe(s) by which output get produced from inputs. A recipe for an output
-declares all its inputs (e.g., data files) and the code files that
-generate the output from the inputs. Just like real recipe it tells us
-what inputs we need to produce an output.
+To use Make we have to write a makefile for each of our [tasks](https://github.com/johanneswieland/RA-Manual/wiki/Tasks). A basic makefile contains first a statement of what output the makefile should generate.
+``` {.makefile language="make"}
+all: <list of files that will be created>
+```
+This says that when we run `make`, we want to makefile to create all the files (or directories) that are listed after `all:`.
+
+Of course, at this stage the makefile does not know how to create this output. This is the second piece of information we need to write in the makefile. It will look like this:
+``` {.makefile language="make"}
+<one or more of the outputs >: <list of files that are needed to create the output>
+    <sequence of commands that generate the output files from the inputs>
+```
+This part of the code is called a "recipe". Just like a cookbook, it tells us what steps we need to follow to create a desired output from a set of inputs. **Note**: the commands must be indented or separated by four spaces from the left edge.
 
 A makefiles thereby documents the dependencies between the data and code files in our
 project folder. If you want to know how outputs are made from inputs and code scripts,
 you just need to look at the make file. Makefiles are machine-readable
 documentation that make your workflow reproducible.
+
+To make it a bit more concrete, suppose you have some dataset `downloadeddata.csv` and a script that cleans the data `cleandata.py` and stores the output as `cleandata.csv`. Your makefile would look like this:
+``` {.makefile language="make"}
+all: cleandata.csv
+
+cleandata.csv: cleandata.py downloadeddata.csv
+    python cleandata.py
+```
+With this makefile we have encoded the workflow. We do not need to write a separate metadata heading at the top of `cleandata.py` to explain what it does. The makefile already tells us what is going on: `cleandata.py` creates `cleandata.csv` from `downloadeddata.csv`.
 
 To execute a makefile run go to its directory and type `make` in the
 command line. Make will execute all the recipes and produce
