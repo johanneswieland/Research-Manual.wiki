@@ -34,6 +34,8 @@ cleandata.csv: cleandata.py downloadeddata.csv
 ```
 With this makefile we have encoded the workflow. We do not need to write a separate metadata heading at the top of `cleandata.py` to explain what it does. The makefile already tells us what is going on: `cleandata.py` creates `cleandata.csv` from `downloadeddata.csv`.
 
+Software Building
+-----------------
 To execute a makefile run go to its directory and type `make` in the
 command line. Make will execute all the recipes and produce
 outputs from inputs.
@@ -46,14 +48,14 @@ output would also not change. So Make rightly concludes that it is a waste of ti
 everything again. Make only executes a recipe if its dependencies have
 changed more recently than its outputs.
 
-If we do change to either a script and an input file then Make will recreate the output file. Further, since the output is an input to another downstream task, Make will also know that it needs to rerun the downstream task since its dependencies have now changed as well. Thus, by using Make we can make sure that whatever changes we do in our project propagate to all affected downstream tasks. Thereby we avoid the error-prone manual execution of scripts.
+If we do change to either a script and an input file then Make will recreate the output file. Further, if the output is also an input to another downstream task, Make will also know that it needs to rerun the downstream task since its dependencies have now changed as well. Thus, by using Make we can make sure that whatever changes we do in our project propagate to all affected downstream tasks. Thereby we avoid the error-prone manual execution of scripts, but we only rerun the parts of our project that need updating.
 
 By using Make throughout our project we make sure that whenever we make
 a code change, then the downstream tasks (and only the downstream tasks)
 are updated as well.
 
 Learn Make
-----------
+==========
 
 Make is not a particularly transparent language, but we tend to use only
 its basic functionality. The following resources are helpful:
@@ -123,7 +125,7 @@ $(folders):
 
     -   `inputs` are the dependencies. These are the data files we need
         to create the outputs. Note that we are looking for these files
-        in the input folder. The backslash ` ` indicates a line break,
+        in the input folder. The backslash `\` indicates a line break,
         so we can stack the input files rather than putting them all on
         one line.
 
