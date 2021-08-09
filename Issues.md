@@ -11,7 +11,7 @@ If you are assigned multiple task complete one before you start the next.
 
 Working on an Issue
 -------------------
-- [Create a branch](https://github.com/johanneswieland/Research-Manual/wiki/Version-Control) called issue-<issue number>.
+- [Create a branch](https://github.com/johanneswieland/Research-Manual/wiki/Version-Control) called issue-[issue number].
 - You are the best judge of when your task is completed.
 
 Deliverable
