@@ -1,4 +1,8 @@
-How often have you updated your code only to find out days (or weeks) later that you did not update a subset of your results because you forgot to re-run that particular script? It is not just you. Manual execution order is naturally error-prone, which is why software has been built this way for decades. In our work, we use build automation tool called Make to prevent manual execution error.
+How often have you updated your code only to find out days (or weeks) later that you did not update a subset of your results because you forgot to re-run that particular script? It is not just you. Manual execution order is naturally error-prone. 
+
+Perhaps you learned your lesson and now include a master build script that executes all commands in the right sequence? But since some of your code takes several hours (or days) to run, you only run the full script occasionally. Once you do run the full script, you find out that updates in the initial stages of the script break parts of the code in later stages. 
+
+What a mess! Which is why software has not been built this way for decades. In our work, we use build automation tool called Make to prevent manual execution error while making our compilation as efficient as possible.
 
 Make
 ====
