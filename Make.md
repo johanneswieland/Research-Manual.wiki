@@ -115,35 +115,37 @@ $(folders):
     python3 $<
 ```
 
--   The first three lines of code (excluding comments) declare variables
-    using `=`
+The first three lines of code (excluding comments) declare variables using `=`
 
-    -   `folders` are the folders we want to create if they do not
+-   `folders` are the folders we want to create if they do not
         already exist. These are `../input ../output` where `../`
         indicates they exist in the directory just above the current
         directory.
 
-    -   `inputs` are the dependencies. These are the data files we need
+-   `inputs` are the dependencies. These are the data files we need
         to create the outputs. Note that we are looking for these files
         in the input folder. The backslash `\` indicates a line break,
         so we can stack the input files rather than putting them all on
         one line.
 
-    -   `outputs` the outputs we want to produce.
+-   `outputs` the outputs we want to produce.
 
--   The next set of lines tell make how the outputs are produced from
+The next set of lines tell make how the outputs are produced from
     the inputs.
 
-    -   `all:` lists all the targets that Make has to create.
+-   `all:` lists all the outputs that Make has to create.
+     - Why are the `$(inputs)` listed in `all:`? Should the inputs not already exist?
+     The input files `fmliquarterly.parquet` and `mtbimonthly.parquet` do already exist, but the symbolic links may not.
+     Here we tell the makefile that it needs to create the symbolic links if they do not yet exist. How? With another recipe (see below).
 
-    -   `$(folders): mkdir $@`. This is a recipe for creating folder. To
+-   `$(folders): mkdir $@`. This is a recipe for creating folder. To
         create the folders `../input ../output` (stored in the variable
         folders) we want to execute the command
         `mkdir ../input ../output`. Make interprets the placeholder `$@`
         as the file name of the target.
 
-    -   The next line creates symbolic links. We produced the files
-        mtbimonthly.parquet as part of a different task, so they are in
+-   The next line creates symbolic links. We produced the file
+        `mtbimonthly.parquet` as part of a different task, so they are in
         the output folder of that tasks.
 
         In this case the file is located in
@@ -156,7 +158,7 @@ $(folders):
         The if statement checks whether the file we want to link to does
         in fact exist.
 
-    -   `../output/cohort_graph.png: cohortgraph.py $(input)` tells make
+-   `../output/cohort_graph.png: cohortgraph.py $(input)` tells make
         that to produce ../output/cohort\_graph.png it needs both
         cohortgraph.py and the set of inputs contained in the input
         variable. If any of these dependencies gets updated Make knows
@@ -166,7 +168,7 @@ $(folders):
         execute the lines below the output and inputs (the recipe). In this case, `python3 $<`
         or, equivalently, `python3 cohortgraph.py`.
 
-    -   Note that in each of the three cases, the commands that create
+-   Note that in each of the three cases, the commands that create
         the outputs are indented. Make will keep executing indented code
         lines of a recipe until the indentation stops. This allows you
         to run multiple scripts in sequence to produce any given output.
