@@ -163,8 +163,7 @@ The next set of lines tell make how the outputs are produced from
         cohortgraph.py and the set of inputs contained in the input
         variable. If any of these dependencies gets updated Make knows
         it needs to recreate the output.
-
-        If Make does see that the dependencies have changed, it will
+If Make does see that the dependencies have changed, it will
         execute the lines below the output and inputs (the recipe). In this case, `python3 $<`
         or, equivalently, `python3 cohortgraph.py`.
 
