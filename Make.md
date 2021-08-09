@@ -4,8 +4,8 @@ Perhaps you learned your lesson and now include a master build script that execu
 
 What a mess! Which is why software has not been built this way for decades. In our work, we use build automation tool called Make to prevent manual execution error while making our compilation as efficient as possible.
 
-Make
-====
+Make Basics
+===========
 
 To use Make we have to write a makefile for each of our [tasks](https://github.com/johanneswieland/RA-Manual/wiki/Tasks). A basic makefile contains first a statement of what output the makefile should generate.
 ``` {.makefile language="make"}
@@ -85,6 +85,8 @@ Writing More Complex Makefiles
 
 Below is an example of a more complex makefile. Most make files we want to
 write have a similar structure.
+
+One can do more complicated things with make, but if you understand the file below you have learned almost all of what we need for our projects. 
 
 ``` {.makefile language="make"}
 ## Definitions
@@ -177,4 +179,8 @@ Common placeholders in makefiles:
 -   `$@` File name of the rule’s target
 
 -   `$<` File name of the first prerequisite
+
+Shell in Make
+-------------
+A useful feature of Make is that we can execute shell commands. For example, you can directly use commands such as `cat` or `rm` in the sequence of commands for a recipe. 
 
