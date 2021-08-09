@@ -12,7 +12,8 @@ If you are assigned multiple task complete one before you start the next.
 Working on an Issue
 -------------------
 - [Create a branch](https://github.com/johanneswieland/Research-Manual/wiki/Version-Control) called issue-[issue number].
-- You are the best judge of when your task is completed.
+- Work on your task until you deem it completed.
+- Once you have completed your code and write-up (see next step), initiate a pull request.
 
 Deliverable
 -----------
