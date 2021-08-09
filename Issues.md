@@ -7,7 +7,7 @@ An issue should be a well-defined [task](https://github.com/johanneswieland/RA-M
 
 
 
-If you are assigned multiple task complete one before you start the next.
+If you are assigned multiple tasks, then complete one before you start the next.
 
 Working on an Issue
 -------------------
