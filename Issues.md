@@ -21,4 +21,4 @@ Deliverable
      - A completed task directory with a markdown file describing what the code does.
      - An entry in the logbook of the results of the exercise.
 
-- Each completed issue should close with a summary. The summary describes the reason for proceeding in the way you did and a link to the deliverable(s).
+- Each completed issue should close with a summary. The summary describes the reason for proceeding in the way you did and a link to the deliverable(s). The summary allows a researcher to understand what we did to address an issue and why, without the need to look at the details of the code basis or the logbook.
