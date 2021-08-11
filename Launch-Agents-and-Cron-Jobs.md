@@ -4,11 +4,11 @@ To automate a task, you first have to write a script (e.g., shell, python) that 
 
 Then you have to schedule the task. In MacOS this works as follows:
 1. Create a launch profile list for your task. It will look like an `xml` file:
-```
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0">
-    <dict>
+    ```
+    <?xml version="1.0" encoding="UTF-8"?>
+    <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+    <plist version="1.0">
+        <dict>
         <key>Label</key>
             <string>updaterepos</string>
         <key>Program</key>
@@ -20,9 +20,9 @@ Then you have to schedule the task. In MacOS this works as follows:
 	    <key>Minute</key> 
             <integer>0</integer> 
 	    </dict>
-    </dict>
-</plist>
-```
+        </dict>
+    </plist>
+    ```
 - `Label` is the name of the process.
 - `Program` is the program that will be executed.
 - `StartCalendarInterval` is the time at which the program will be executed. If your computer is asleep during this time, it will execute when it wakes up. If your computer is turned off, it will execute when it next reaches that time.
