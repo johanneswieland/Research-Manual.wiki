@@ -23,9 +23,11 @@ Then you have to schedule the task. In MacOS this works as follows:
         </dict>
     </plist>
     ```
-- `Label` is the name of the process.
-- `Program` is the program that will be executed.
-- `StartCalendarInterval` is the time at which the program will be executed. If your computer is asleep during this time, it will execute when it wakes up. If your computer is turned off, it will execute when it next reaches that time.
-1. x
+    - `Label` is the name of the process.
+    - `Program` is the program that will be executed.
+    - `StartCalendarInterval` is the time at which the program will be executed. If your computer is asleep during this time, it will execute when it wakes up. If your computer is turned off, it will execute when it next reaches that time.
+1. Save the file as `<label>.plist` in `~/Library/LaunchAgents/`, where `<Label>` is the name of the process.
+1. To start the process run `launchctl load ~/Library/LaunchAgents/<Label>.plist` followed by `launchctl start <Label>`.
+1. You can verify that it runs by typing `launchctl list` and checking that it is in the list. If you have a lot of processes, `launchctl list | grep <Label>` will immediately filter for your process.
 
 For Linux, you can use Cron to similar effect.
