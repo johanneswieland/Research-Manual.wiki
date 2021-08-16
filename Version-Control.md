@@ -39,6 +39,7 @@ In our example `<folder path>` is `~/Dropbox/CoolProject/Tasks`.
     * The `<LOCAL FOLDER DIRECTORY>` is the directory of the folder you created in step 2.
 
 1. To be able to push to the repo you have to add it as a remote.
+    * This may require you to configure an [access token](https://stackoverflow.com/questions/68775869/support-for-password-authentication-was-removed-please-use-a-personal-access-to)
 
 # A Typical Workflow in Git
 
