@@ -51,6 +51,6 @@ Some actions are globally considered bad practice. You should avoid all of the f
 	
 	Best practice is to not include any hard numbers in code files at all. Rather, store them in a separate ``options'' file and import the numbers. This practice ensures that if we change one number (e.g. shorten the sample), we do so for the entire project.
 	
-	YAML or JSON are good formats for storing numbers. We have a folder called ``globaloptions'' for such files.
+	YAML or JSON are good formats for storing numbers. We have a folder called `globaloptions` for such files.
 	
 1. NEVER use absolute file paths. They are almost guaranteed to break the code on any machine but your own.
