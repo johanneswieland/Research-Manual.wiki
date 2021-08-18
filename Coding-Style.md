@@ -32,6 +32,8 @@ A test script gives you peace of mind when you modify the function. By running i
 Forbidden Actions
 =================
 
+Some actions are globally considered bad practice. You should avoid all of the following:
+
 1. NEVER copy-paste code. Whenever you think about CTRL/CMD + C, an alarm bell should go off in your head!
 	
 	**Don't repeat yourself** is canonical advice given to all programers.
