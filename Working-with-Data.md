@@ -15,5 +15,5 @@ From experience, most data processing errors occur either during the merging
 process or in creating variables after merging. Hence it is a good idea to delay merging as far into the
 pipeline as possible. When you do merge, you should check that the merge
 performs as expected. For example, you can check that the number of
-observations before the merge and after the merge is the same using an
-`assert` test.
+observations before the merge and after the merge is the same using [an
+`assert` test](https://github.com/johanneswieland/Research-Manual/wiki/Coding-Style).
