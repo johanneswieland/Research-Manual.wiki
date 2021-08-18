@@ -6,6 +6,7 @@
 * [Version Control](https://github.com/johanneswieland/RA-Manual/wiki/Version-Control)
 * [Documenting Data](https://github.com/johanneswieland/RA-Manual/wiki/Documenting-Data)
 * [Working with Data](https://github.com/johanneswieland/RA-Manual/wiki/Working-with-Data)
+* [Coding Style](https://github.com/johanneswieland/Research-Manual/wiki/Coding-Style)
 * [Make](https://github.com/johanneswieland/RA-Manual/wiki/Make)
 * [Shell](https://github.com/johanneswieland/RA-Manual/wiki/Shell)
 * [Plots](https://github.com/johanneswieland/RA-Manual/wiki/Plots)
