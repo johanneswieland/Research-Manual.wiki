@@ -122,8 +122,10 @@ directories of known executables.
 2.  If you use `bash` type `nano $HOME/.bashrc` if `zsh` type
     `nano $HOME/.zshrc`.
 
-3.  In the file copy the line\
-    `export PATH=$PATH:/Applications/Stata/StataSE.app/Contents/MacOS`.
+3. **At the end of the file** add the line
+    - MacOS: `export PATH=$PATH:/Applications/Stata/StataSE.app/Contents/MacOS` 
+    - Linux / WSL: `export PATH=$PATH:/usr/local/stata`. 
+      If you installed in a different directory (e.g. `/usr/local/stataXX`, modify the path accordingly.
 
 4.  Save the file and exit.
 
