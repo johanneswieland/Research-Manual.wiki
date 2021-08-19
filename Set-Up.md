@@ -132,6 +132,8 @@ directories of known executables.
 5.  Close all terminal windows, reopen, and verify that that Stats is
     part of your path by typing `echo $PATH`
 
+6. If you see Stata in your `PATH`, run `stata`. If you get a `shared library` error on Linux, make sure you have a recent version of [glib installed](https://www.gnu.org/software/libc/).
+
 Alternatively (MacOS only) you can:
 
 1.  In any directory create a file called “stata” using `nano stata`.
