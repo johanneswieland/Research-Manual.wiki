@@ -91,6 +91,8 @@ then the editor will open and you can write the commit message.
 1. `git push`
     * Sends your changes to remote depository.
 
+1. You should use adding, committing, and pushing regularly as you work on your task. These commands [create a backup of your current work.](#commit-early,-commit-often)
+
 1. Go to the remote repository and start a pull request from your commit.
     * In order for others to review your code before merging, *you* have to start a pull request.
     * You may need to change your code based on the comments you receive.
