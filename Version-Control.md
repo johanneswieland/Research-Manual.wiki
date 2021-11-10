@@ -92,6 +92,7 @@ then the editor will open and you can write the commit message.
     * Sends your changes to remote depository.
 
 1. Go to the remote repository and start a pull request from your commit.
+    * In order for others to review your code before merging, *you* have to start a pull request.
     * You may need to change your code based on the comments you receive.
     * To do so, keep working on your local branch. When you are done with the edits, add the new files, commit again, and push.
     * Especially as you learn you may run into merge conflicts. This is generally not problematic: [see the guide below](#merge-conflicts).
@@ -106,10 +107,18 @@ then the editor will open and you can write the commit message.
 
 You are now back at Step 1.
 
+## Commit early, commit often
+
+When you commit your branch, Git will store this version of your project locally. When you then *push* your branch, Git will also store the branch remotely on GitHub. For example, if you work on the branch `issue-XYZ` locally, then committing will store a new version of the branch locally. Pushing will store the same version under branch `issue-XYZ` on GitHub. It will *not* override anyone else's code. Rather, you should think of committing and pushing as saving a snapshot of your current work on an external drive. 
+
+If anything goes wrong with your computer and you loose your current work, then you can always restore your last commit on GitHub. Since committing acts as a backup, the standard programming mantra is: **commit early, commit often.**
+
+
 ## Commit Message
 
 To make sure we have consistent commit messages, it is useful to start from a template. I usually include it in the root of the repository as `.gitmessage.txt`. This message is [Chris Beams' Template](https://chris.beams.io/posts/git-commit/).
 - You can make it your default template by executing `git config --local commit.template .gitmessage.txt`.
+
 
 ## Merge Conflicts
 
