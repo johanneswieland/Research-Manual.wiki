@@ -18,6 +18,8 @@ It will take a while to get used to Git and understand how to use it. The good n
 
 We use Git for version control.
 
+The [Pro Git book](https://git-scm.com/book/en/v2) is the standard reference for git. I highly recommend reading (at least) the first three chapters of the book. Working with git becomes much easier once you to know the basics of how git works.
+
 ## Getting an *Existing* Git Repository onto Your Computer
 
 To get started with working on an *existing* repository: 
