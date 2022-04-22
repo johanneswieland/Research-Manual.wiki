@@ -2,8 +2,9 @@ A task is a single chunk of work, [a quantum of workflow](https://hrdag.org/2016
 
 Why Tasks?
 ---------
-- portable
-- self-documenting
+- Tasks can be easily *ported* to different projects. The only step required is to copy the task folder.
+- The structure of the task folder automatically *documents* the task: inputs are transformed with code into outputs.
+- *Collaboration* is simple as each member is assigned separate tasks.
 
 Inputs and Outputs
 -------
