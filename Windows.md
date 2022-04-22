@@ -17,4 +17,4 @@ You need to clone Git repository into the Linux subdirectory. The WSL file syste
 
 Software
 --------
-The software we use to execute our code (e.g., Stata) must also be installed on Linux. Follow the instructions in (Set-Up)[https://github.com/johanneswieland/RA-Manual/wiki/Set-Up]. In particular, make sure that the software is added to the Linux `PATH`.
+The software we use to execute our code (e.g., Stata) must also be installed on Linux. Follow the instructions in [Set-Up](https://github.com/johanneswieland/RA-Manual/wiki/Set-Up). In particular, make sure that the software is added to the Linux `PATH`.
