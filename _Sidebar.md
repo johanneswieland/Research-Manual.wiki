@@ -8,6 +8,7 @@
 * [Working with Data](https://github.com/johanneswieland/RA-Manual/wiki/Working-with-Data)
 * [Coding Style](https://github.com/johanneswieland/Research-Manual/wiki/Coding-Style)
 * [Make](https://github.com/johanneswieland/RA-Manual/wiki/Make)
+* [Virtual Enironments](https://github.com/johanneswieland/RA-Manual/wiki/Virtual-Enironments)
 * [Shell](https://github.com/johanneswieland/RA-Manual/wiki/Shell)
 * [Plots](https://github.com/johanneswieland/RA-Manual/wiki/Plots)
 
