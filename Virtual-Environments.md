@@ -10,7 +10,30 @@ How difficult it is to set up virtual environments up varies by software.
 
 ### Python
 
-Python makes is particularly easy. First you create a text file, commonly called `requirements.txt`, at the bottom of your git directory. This requirements file will look like this:
+Python makes it particularly easy. There are two steps, one to fix the python version number, the other to fix the version number of the packages.
+
+#### Python environment
+
+The simplest way to fix the python version for each project is to use `pyenv` ([https://pyenv.net](https://pyenv.net)). Follow the link for windows instructions as I will cover UNIX machines here. On a Mac you can install `pyenv` using either homebrew or following the link for a package. To install new versions of python using `pyenv` run:
+```
+pyenv install [version number, e.g. 3.12.11]
+```
+To make sure `pyenv` is configured when you initiate a terminal, add the following lines to your shell (e.g., `.zshrc`):
+```
+export PYENV_ROOT="$HOME/.pyenv"
+export PATH="$PYENV_ROOT/bin:$PATH"
+eval "$(pyenv init -)"
+```
+Then in the home folder of your project you can fix the python version with
+```
+pyenv local [version number, e.g. 3.12.11]
+```
+
+You can check if your installation was successful by running `python --version` which should return the version number you requested.
+
+#### Packages environment
+
+Create a text file, commonly called `requirements.txt`, at the bottom of your git directory. This requirements file will look like this:
 ```
 openpyxl==3.0.0
 pandas==1.3.2
